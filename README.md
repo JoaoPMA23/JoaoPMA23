@@ -23,7 +23,7 @@
 
 ---
 
-### ⚡ Perfil de Engenharia
+### ⚡ Perfil
 
 > Desenvolvedor Full Stack focado em conduzir aplicações da arquitetura de banco de dados até a entrega e operação em produção.
 >

@@ -1,6 +1,6 @@
-<!-- Hero Banner (XML/SVG Corrigido — Sem < > ou & dentro do capsule-render) -->
+<!-- Hero Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,55:312E81,100:EF4444&height=200&section=header&text=Jo%C3%A3o%20Pedro%20Martins&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Moderniza%C3%A7%C3%A3o%20de%20Sistemas%20%E2%80%A2%20AI%20%2B%20RAG&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,55:312E81,100:EF4444&height=200&section=header&text=Jo%C3%A3o%20Pedro%20Martins&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20PHP%20%2B%20Laravel%20%E2%80%A2%20React%20%2B%20Next.js%20%E2%80%A2%20TypeScript%20%E2%80%A2%20SQL&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
   <!-- Linha estilo Terminal (JetBrains Mono) -->
   <a href="https://github.com/JoaoPMA23">
@@ -68,7 +68,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🏢 <a href="https://github.com/JoaoPMA23/Contabilidade">SC Contabilidade — Portal & CRM Próprio</a></h4>
-      <p>Arquitetei e desenvolvi, do zero à produção, a modernização do portal <b>sccontab.com.br</b> integrada a um CRM administrativo sob medida.</p>
+      <p>Arquitetei e desenvolvi sozinho, do zero à produção, a modernização do portal <b>sccontab.com.br</b> integrada a um CRM administrativo sob medida.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js_14-0B0F19?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
